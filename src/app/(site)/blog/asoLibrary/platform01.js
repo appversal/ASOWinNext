@@ -273,29 +273,31 @@ export const platform01 = [
   }),
   P({
     slug: "app-store-and-google-play-fees",
+    updatedAt: "2026-12-29",
     title: "App Store and Google Play Fees Explained: Developer Costs and Commissions",
     seoTitle: "App Store and Google Play Fees: Costs and Commissions",
     description: "What it costs to publish and sell apps: developer account fees, 15% and 30% commissions, subscription rates, and how to model app store fees in pricing.",
     primaryKeyword: "App Store and Google Play fees",
     secondaryKeywords: ["Apple commission", "Google Play service fee", "app store fees 15%"],
     category: "Platform Guides",
-    answer: "Apple charges $99 per year for the Developer Program, and Google charges a one-time $25 registration fee. On sales of digital goods, both stores take a commission. It is typically 30%, falling to 15% for qualifying small developers (Apple's Small Business Program and Google's first $1 million in yearly earnings) and for subscriptions (from day one on Google Play, and after a subscriber's first year on Apple). Regional rules, especially in the US and EU, have added alternative options.",
+    answer: "Apple charges $99 per year for the Developer Program, and Google charges a one-time $25 registration fee. On sales of digital goods, both stores take a commission. It is typically 30%, falling to 15% for qualifying small developers (Apple's Small Business Program and Google's first $1 million in yearly earnings) and for subscriptions (from day one on Google Play, and after a subscriber's first year on Apple). In the US, UK and European Economic Area, Google has used a newer structure since June 30, 2026: a service fee plus a separate 5% billing fee.",
     sections: [
       ["Account fees: the fixed costs", [
         "Publishing on the App Store requires the Apple Developer Program, which costs $99 per year for individuals and organizations, with fee waivers for some nonprofits, educational institutions, and government entities. If the membership lapses, your apps are removed from sale until you renew. Google Play has a one-time $25 registration fee with no renewal.",
         "These fixed costs are small compared with commissions, but they shape some decisions. Enrolling as an organization on both platforms is better for companies even though it takes longer to verify, because the seller name builds trust and some categories effectively require it. Our step-by-step guides to [publishing on Google Play](/blog/how-to-publish-app-on-google-play/) and [publishing on the App Store](/blog/how-to-publish-app-on-app-store/) cover enrollment in detail.",
       ]],
       ["Commission on digital goods: 30% and 15%", [
-        "When users buy paid apps, in-app purchases, or subscriptions for digital content, both stores take a commission. The standard rate on Apple is 30%. Developers who earned up to $1 million in proceeds in the prior calendar year can join Apple's Small Business Program and pay 15%. On Google Play, the service fee is 15% on the first $1 million of earnings each year for developers who enroll, and 30% above that.",
+        "When users buy paid apps, in-app purchases, or subscriptions for digital content, both stores take a commission. The standard rate on Apple is 30%. Developers who earned up to $1 million in proceeds in the prior calendar year can join Apple's Small Business Program and pay 15%. See our guide to the [App Store Small Business Program](/blog/app-store-small-business-program/) for eligibility. On Google Play, the fee is 15% on the first $1 million of earnings each year for developers who enroll, and 30% above that, in markets still on the older structure.",
+        "In the US, UK and European Economic Area, Google now charges a service fee plus a 5% billing fee when you use Google Play Billing. The service fee is 10% on the first $1 million a year. Above that, it is 20% for purchases from new installs and 25% for existing installs, with lower rates for developers in Google's Apps Experience and Games Level Up programs. Google plans to extend this structure to other markets.",
         "Physical goods and services consumed outside the app, such as food delivery, rides, or retail orders, generally do not use the stores' billing systems and carry no commission. Ad-supported apps also pay nothing on ad revenue. That is why monetization model, not just price, determines how much of your revenue goes to the platform.",
       ]],
       ["Subscriptions: the 15% rate", [
-        "Subscriptions have their own rates. On Google Play, auto-renewing subscriptions carry a 15% service fee from the first day. On Apple, the commission on an auto-renewable subscription drops from 30% to 15% after the subscriber completes one year of paid service, and Small Business Program members pay 15% throughout.",
+        "Subscriptions have their own rates. On Google Play, auto-renewing subscriptions cost 15% from the first day. Under the newer structure that is a 10% service fee plus the 5% billing fee. On Apple, the commission on an auto-renewable subscription drops from 30% to 15% after the subscriber completes one year of paid service, and Small Business Program members pay 15% throughout.",
         "This makes retention financially valuable twice: you keep the customer and a larger share of each payment. It is one reason subscription apps invest in [free trials](/blog/free-trial-strategies/), [win-back offers](/blog/subscription-offer-codes-win-back-offers/), and clear [subscription messaging](/blog/app-store-pricing-and-subscription-messaging/) that reduces early cancellations.",
       ]],
       ["Regional changes: US, EU, and alternative billing", [
-        "Regulation and litigation have changed the rules in several markets. In the European Union, the Digital Markets Act lets developers use alternative app marketplaces and payment options on iOS under separate business terms with their own fee structure, which Apple revised in 2025. In the United States, court rulings have allowed developers to link users to external purchase options, and Google has introduced alternative billing and external offer programs in some countries.",
-        "These options can reduce fees but add costs and complexity: payment processing, fraud, refunds, tax, and support you would otherwise not handle, plus potential conversion loss from leaving the native purchase flow. Model the full cost before switching, and check each platform's current regional terms. Our guide to [alternative app marketplaces in the EU](/blog/eu-alternative-app-marketplaces-dma/) covers the European options.",
+        "Regulation and litigation have changed the rules in several markets. In the European Union, the Digital Markets Act lets developers use alternative app marketplaces and payment options on iOS. Since October 1, 2026, Apple has applied one set of EU business terms: 26% with in-app purchase, or 15% for reduced-rate programs and subscriptions after their first year. In the United States, court rulings have allowed developers to link users to external purchase options, and Google has introduced alternative billing and external offer programs in some countries.",
+        "These options can reduce fees but add costs and complexity: payment processing, fraud, refunds, tax, and support you would otherwise not handle, plus potential conversion loss from leaving the native purchase flow. Model the full cost before switching, and check each platform's current regional terms. Our guides to [external purchase links](/blog/external-purchase-links-app-store-google-play/) and [alternative app marketplaces in the EU](/blog/eu-alternative-app-marketplaces-dma/) cover the current options.",
       ]],
       ["Taxes, currency, and price tiers", [
         "Both stores act as the merchant of record in most countries and handle sales tax or VAT on your behalf, deducting it before calculating proceeds. That means the commission applies to the price excluding tax, and your proceeds vary by country even at the same nominal price. Both platforms provide price points per currency and can generate localized prices from a base price.",
@@ -322,7 +324,7 @@ export const platform01 = [
     metrics: ["Effective commission rate by platform", "Net proceeds per paying user", "Share of subscribers past one year on iOS", "Refund rate by product", "Net revenue by country"],
     faqs: [
       ["How much does Apple take from app sales?", "Typically 30% of digital sales, or 15% for Small Business Program members and for auto-renewing subscriptions after a subscriber's first paid year. Regional terms can differ."],
-      ["How much does Google Play take?", "Google's service fee is 15% on the first $1 million of yearly earnings for enrolled developers and 30% above that. Auto-renewing subscriptions carry a 15% fee from day one."],
+      ["How much does Google Play take?", "15% on the first $1 million of yearly earnings and for auto-renewing subscriptions. Above $1 million, other purchases cost 30% in markets on the older structure. In the US, UK and EEA the standard rate is a 20% or 25% service fee, depending on when the user installed, plus a 5% billing fee."],
       ["Do I pay commission on ads or physical goods?", "No. Ad revenue and payments for physical goods or services consumed outside the app do not go through store billing and carry no store commission."],
       ["Is the Apple developer fee one-time?", "No. The Apple Developer Program is $99 per year. Google Play's $25 registration fee is one-time."],
     ],
@@ -330,6 +332,7 @@ export const platform01 = [
     serviceLinks: ["/services/app-store-optimization/", "/services/paid-user-acquisition/"],
     sources: [
       { label: "Apple: App Store Small Business Program", url: "https://developer.apple.com/app-store/small-business-program/" },
+      { label: "Google Play: Service fees", url: "https://support.google.com/googleplay/android-developer/answer/112622?hl=en" },
       { label: "Apple Developer Program", url: "https://developer.apple.com/programs/" },
       { label: "Google Play Console Help Center", url: "https://support.google.com/googleplay/android-developer/" },
     ],

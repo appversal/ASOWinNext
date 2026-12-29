@@ -1,0 +1,73 @@
+// Contextual links from established guides to newer ones. Each entry appends one
+// sentence to the end of a named section: { slug: [[section heading, sentence], ...] }.
+// index.js throws at build time if a slug or heading no longer exists.
+export const inboundLinks = {
+  "age-rating-and-content-ratings-aso": [["Maintain over time", "New state laws also pass age signals to apps, so read our guide to [app store age verification laws](/blog/app-store-age-verification-laws/)."]],
+  "kids-family-app-aso": [["Know the rules first", "In the US, add the new [app store age verification laws](/blog/app-store-age-verification-laws/) to that list."]],
+  "app-privacy-policy-guide": [["Children's data", "If you receive age signals from Apple or Google, see what [app store age verification laws](/blog/app-store-age-verification-laws/) ask of developers."]],
+  "google-play-developer-account-guide": [["Identity verification", "Google now also ties package names to verified developers. See [Android developer verification](/blog/android-developer-verification/) for the dates and steps."]],
+  "how-to-publish-app-on-google-play": [
+    ["Prepare a build Google Play will accept", "Check the current [Google Play target API level](/blog/google-play-target-api-level/) before you upload, because an older target blocks submission."],
+    ["Choose the right account type before anything else", "Your identity also matters for apps you share outside Play, as our guide to [Android developer verification](/blog/android-developer-verification/) explains."],
+  ],
+  "samsung-galaxy-store-aso": [["Publishing through Samsung Seller Portal", "Galaxy Store is one of the first stores covered by [Android developer verification](/blog/android-developer-verification/), so register your package name as part of setup."]],
+  "how-to-update-an-app": [
+    ["Prompting users to update", "For the technical options on each platform, see [in-app updates and force update](/blog/in-app-updates-force-update/)."],
+    ["Store requirements that force updates", "The dates and the effect on visibility are in our [Google Play target API level guide](/blog/google-play-target-api-level/)."],
+  ],
+  "why-app-store-ranking-dropped": [["Cause 9: policy issues", "On Android, an outdated [target API level](/blog/google-play-target-api-level/) can also hide your app from new users on newer phones."]],
+  "google-play-console-guide": [
+    ["Policy status and declarations", "Two items worth checking now are your [target API level](/blog/google-play-target-api-level/) and your [developer verification](/blog/android-developer-verification/) status."],
+    ["Statistics and store performance", "Tag your own links first, using our guide to [app campaign tracking links](/blog/app-campaign-tracking-links/)."],
+  ],
+  "android-vitals-anr-crash-thresholds": [["Preventing regressions", "When a bad build does get out, [prompt users to update](/blog/in-app-updates-force-update/) from Play Console."]],
+  "app-store-review-guidelines-explained": [["4.2 and 4.3: minimum functionality and spam", "If someone has cloned your app, guideline 4.1 is the one to cite. See [how to report a copycat app](/blog/report-copycat-app/)."]],
+  "app-title-naming-strategy": [["Check trademark and availability", "If another app is already using your name, here is [how to report a copycat app](/blog/report-copycat-app/)."]],
+  "handling-review-bombing": [["Report through official channels", "Fake reviews sometimes arrive together with a clone. Our guide to [reporting a copycat app](/blog/report-copycat-app/) covers that case."]],
+  "version-rollout-ratings-protection": [["Use the platform tools", "Once the new build is stable, [in-app updates](/blog/in-app-updates-force-update/) help move people off the old one."]],
+  "crash-rate-and-store-ranking": [["Link stability to releases", "Users stuck on a broken version need a push, which our guide to [in-app updates and force update](/blog/in-app-updates-force-update/) covers."]],
+  "how-to-make-money-from-an-app": [
+    ["Model revenue before you build", "Include the lower [Small Business Program](/blog/app-store-small-business-program/) rate and the [payout schedule](/blog/when-do-apple-and-google-pay-developers/) in that model."],
+  ],
+  "web-to-app-funnels-web-checkout": [["Store rules are changing", "For current rules and fees by region, see [external purchase links](/blog/external-purchase-links-app-store-google-play/)."]],
+  "eu-alternative-app-marketplaces-dma": [["Payments and fees under the EU terms", "Apple moved to a single set of EU business terms on October 1, 2026. Our guide to [external purchase links](/blog/external-purchase-links-app-store-google-play/) lists the current rates."]],
+  "app-monetization-strategies": [
+    ["Web payments and store fees", "Compare the options in [external purchase links](/blog/external-purchase-links-app-store-google-play/), and check whether you qualify for the [App Store Small Business Program](/blog/app-store-small-business-program/)."],
+    ["Measuring monetization", "For the formulas, see [ARPU, ARPPU and ARPDAU](/blog/arpu-arppu-arpdau/)."],
+  ],
+  "involuntary-churn-billing-retry": [["Effects on reviews and ratings", "Disputed charges follow a separate path, explained in [app refunds](/blog/app-refunds-app-store-google-play/)."]],
+  "app-store-pricing-and-subscription-messaging": [["Explain trials and billing", "Unclear terms are a leading cause of [app refunds](/blog/app-refunds-app-store-google-play/)."]],
+  "paywall-design-best-practices": [["Testing your paywall", "If you need a tool for this, compare [RevenueCat, Adapty and Superwall](/blog/revenuecat-vs-adapty-vs-superwall/)."]],
+  "subscription-app-pricing-strategy": [
+    ["Testing price points", "Our comparison of [RevenueCat, Adapty and Superwall](/blog/revenuecat-vs-adapty-vs-superwall/) covers tools that run these tests."],
+    ["Pricing and store commissions", "Most small teams qualify for 15% through the [App Store Small Business Program](/blog/app-store-small-business-program/)."],
+  ],
+  "apple-developer-account-guide": [["After enrolling: first steps", "If you will sell anything, enroll in the [App Store Small Business Program](/blog/app-store-small-business-program/) before your first sale."]],
+  "app-marketing-budget": [["Seasonal budgeting", "Store revenue also arrives weeks after the sale. See [when Apple and Google pay developers](/blog/when-do-apple-and-google-pay-developers/) before you commit cash."]],
+  "ltv-cac-ratio-for-apps": [["Payback period", "Add the stores' [payout schedule](/blog/when-do-apple-and-google-pay-developers/) to your payback estimate, since cash arrives later than revenue."]],
+  "app-category-selection-aso": [["Understand chart and browse effects", "In the US, [App Store tags](/blog/app-store-tags/) now add another browse route."]],
+  "app-store-connect-guide": [
+    ["Product page metadata", "While you are there, review your [App Store tags](/blog/app-store-tags/) and deselect any that mislead."],
+    ["Screenshots and previews", "You can also add a header and a search results image. See [App Store Creative Assets](/blog/app-store-creative-assets/)."],
+  ],
+  "app-store-screenshot-sizes": [["Design for search results, not just the product page", "iOS 27 also supports dedicated artwork for search, with sizes listed in [App Store Creative Assets](/blog/app-store-creative-assets/)."]],
+  "app-product-page-anatomy": [["Screenshots", "On recent iOS versions, a header image can sit above them. See [App Store Creative Assets](/blog/app-store-creative-assets/)."]],
+  "ios-widgets-live-activities-engagement": [["Widgets as a store selling point", "The actions behind your widgets can also appear in Siri and Spotlight through [App Intents](/blog/app-intents-siri-spotlight/)."]],
+  "geo-aeo-for-mobile-apps": [["Technical foundations for AI crawlers", "On the device itself, the equivalent work is [App Intents for Siri and Spotlight](/blog/app-intents-siri-spotlight/)."]],
+  "attribution-and-organic-uplift": [["Use controls where possible", "Start by tagging every channel you own with [app campaign tracking links](/blog/app-campaign-tracking-links/), and rule out [install fraud](/blog/app-install-fraud/) that claims organic users."]],
+  "mobile-measurement-partners-compared": [
+    ["Do you need an MMP yet?", "For owned channels, free [app campaign tracking links](/blog/app-campaign-tracking-links/) may be enough."],
+    ["Implementation and data quality", "Know the common types of [app install fraud](/blog/app-install-fraud/) before you rely on default filters."],
+  ],
+  "influencer-marketing-for-mobile-apps": [["Track installs and value", "Our guide to [app campaign tracking links](/blog/app-campaign-tracking-links/) shows how to build a link for each creator."]],
+  "app-landing-page-best-practices": [["Smart banners and measuring conversion", "For the setup, see our full guide to [Smart App Banners](/blog/smart-app-banners/)."]],
+  "deep-linking-and-deferred-deep-links": [["Use cases across the funnel", "Website visitors are an easy first case, using [Smart App Banners](/blog/smart-app-banners/) that pass the current page to the app."]],
+  "cost-per-install-cpi-explained": [["Why benchmarks mislead", "A CPI far below the market is also a warning sign of [app install fraud](/blog/app-install-fraud/)."]],
+  "mobile-app-ltv-calculation": [["LTV by monetization model", "If you are choosing between related metrics, see [ARPU, ARPPU and ARPDAU](/blog/arpu-arppu-arpdau/)."]],
+  "dau-mau-stickiness-ratio": [["Limitations to keep in mind", "Pair it with a revenue metric such as [ARPDAU](/blog/arpu-arppu-arpdau/) to see whether engagement pays."]],
+  "mobile-app-retention-rate-benchmarks": [["What typical retention looks like", "For the wider market picture, see our [app store statistics](/blog/app-store-statistics/)."]],
+  "mobile-app-marketing-strategy": [["Start with positioning, not channels", "Our [app store statistics](/blog/app-store-statistics/) show why conversion and retention matter more as downloads level off."]],
+  "mac-app-store-optimization": [["How Mac discovery differs from iPhone", "If you also ship on Windows, see [Microsoft Store optimization](/blog/microsoft-store-optimization/)."]],
+  "chrome-web-store-extension-optimization": [["How people find extensions", "Two related stores with their own rules are the [Shopify App Store](/blog/shopify-app-store-optimization/) and the [Microsoft Store](/blog/microsoft-store-optimization/)."]],
+  "b2b-saas-mobile-app-aso": [["Protect branded discovery", "If your customers are merchants, [Shopify App Store optimization](/blog/shopify-app-store-optimization/) may bring in more qualified users than the mobile stores."]],
+};

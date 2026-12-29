@@ -51,9 +51,29 @@ import { growth04 } from "./growth04";
 import { verticals05 } from "./verticals05";
 import { growth05 } from "./growth05";
 import { growth06 } from "./growth06";
+import { policy01 } from "./policy01";
+import { revenue01 } from "./revenue01";
+import { discover01 } from "./discover01";
+import { insights01 } from "./insights01";
+import { inboundLinks } from "./inboundLinks";
 
 const deep = { ...deep01, ...deep02, ...deep03, ...deep04, ...deep05 };
 const extras = { ...extras01, ...extras02, ...extras03, ...extras04, ...extras05 };
+
+// Appends the sentences from inboundLinks to the end of their named sections.
+const withInboundLinks = (slug, sections) => {
+  const pending = new Map(inboundLinks[slug] || []);
+  const linked = sections.map((section) => {
+    const sentence = pending.get(section.heading);
+    if (!sentence) return section;
+    pending.delete(section.heading);
+    const paragraphs = [...section.paragraphs];
+    paragraphs.push(`${paragraphs.pop()} ${sentence}`);
+    return { ...section, paragraphs };
+  });
+  if (pending.size) throw new Error(`inboundLinks: no section "${[...pending.keys()].join('", "')}" in ${slug}`);
+  return linked;
+};
 
 const wordCount = (post) =>
   [post.answer, ...post.sections.flatMap((s) => s.paragraphs), ...post.faqs.map((f) => f.a), ...post.playbook, ...post.metrics, ...(post.steps || []).flat(), ...(post.examples || []).flat()]
@@ -69,6 +89,7 @@ export const libraryPosts = [
   ...retention02, ...paid01, ...paid02, ...games01, ...games02, ...verticals01, ...verticals02,
   ...verticals03, ...verticals04, ...markets01, ...markets02, ...advanced01, ...advanced02, ...advanced03,
   ...monetize01, ...ops01, ...engage01, ...channels01, ...competitors01, ...growth02, ...growth03, ...growth04, ...verticals05, ...growth05, ...growth06,
+  ...policy01, ...revenue01, ...discover01, ...insights01,
 ].map((post) => {
   const topic = post.primaryKeyword.charAt(0).toUpperCase() + post.primaryKeyword.slice(1);
   const headingFor = (heading) =>
@@ -80,6 +101,11 @@ export const libraryPosts = [
   const extra = (extras[post.slug] || []).map(([heading, paragraphs]) => ({ heading: headingFor(heading), paragraphs }));
   const d = deep[post.slug] || {};
   const calc = d.calc ? [{ heading: d.calc[0], paragraphs: d.calc[1] }] : [];
-  const merged = { ...post, sections: [...post.sections, ...extra, ...calc], steps: d.steps || post.steps || [], examples: d.examples || post.examples || [] };
+  const merged = { ...post, sections: withInboundLinks(post.slug, [...post.sections, ...extra, ...calc]), steps: d.steps || post.steps || [], examples: d.examples || post.examples || [] };
   return { ...merged, readTime: `${Math.max(2, Math.round(wordCount(merged) / 200))} min read` };
 });
+
+const librarySlugs = new Set(libraryPosts.map((post) => post.slug));
+for (const slug of Object.keys(inboundLinks)) {
+  if (!librarySlugs.has(slug)) throw new Error(`inboundLinks: unknown post ${slug}`);
+}
